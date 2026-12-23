@@ -1,0 +1,29 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "menu-bar-timers",
+  "title": "Timers",
+  "description": "Start and manage timers and alarms in the Timers menu bar app.",
+  "icon": "icon.png",
+  "author": "bMobiustri",
+  "platforms": ["macOS"],
+  "categories": ["Productivity"],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "start-timer",
+      "title": "Start Timer",
+      "description": "Start a timer or alarm, such as 5m \"tea\" or 11:20 \"call mom\".",
+      "mode": "no-view",
+      "arguments": [{ "name": "text", "type": "text", "placeholder": "5m \"tea\"", "required": true }]
+    },
+    {
+      "name": "manage-timers",
+      "title": "Manage Timers",
+      "description": "Open the Timers dropdown in the menu bar.",
+      "mode": "no-view"
+    }
+  ],
+  "dependencies": { "@raycast/api": "^2.18.1" },
+  "devDependencies": { "@types/node": "^24.0.0", "@types/react": "^19.0.0", "typescript": "^5.8.0" },
+  "scripts": { "build": "ray build", "dev": "ray develop" }
+}
